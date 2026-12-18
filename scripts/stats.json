@@ -1,5 +1,5 @@
 {
- "total": 112,
+ "total": 140,
  "weeks": [
   {
    "start": "2025-12-14",
@@ -211,26 +211,30 @@
   },
   {
    "start": "2026-12-13",
-   "count": 0
+   "count": 28
   }
  ],
- "repos": 14,
+ "repos": 15,
  "languages": [
   [
+   "TypeScript",
+   27.8
+  ],
+  [
    "JavaScript",
-   41.5
+   26.2
   ],
   [
    "CSS",
-   28.8
+   23.3
   ],
   [
    "HTML",
-   27.7
+   17.5
   ],
   [
-   "Python",
-   1.7
+   "PLpgSQL",
+   4
   ]
  ]
 }
